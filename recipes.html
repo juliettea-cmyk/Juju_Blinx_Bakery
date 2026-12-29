@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recipes - Juju_Blinx_Bakery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <header class="navbar">
+    <a href="index.html" class="logo">
+      <div class="nav-pfp-wrap">
+        <img src="img/pfp.png" alt="Juju Blinx Bakery profile picture" class="nav-pfp">
+      </div>
+      <span>Juju_Blinx_Bakery</span>
+    </a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="recipes.html">Recipes</a>
+
+      <div class="nav-dropdown">
+        <button type="button" id="tools-menu-btn" class="nav-dropdown-btn" aria-expanded="false" aria-controls="tools-dropdown-menu">
+          Baking tools ▾
+        </button>
+        <div id="tools-dropdown-menu" class="nav-dropdown-menu">
+          <a href="tools.html#tool-converter">Measurement converter</a>
+          <a href="tools.html#tool-resizer">Resize a recipe</a>
+          <a href="tools.html#tool-oven">Oven temperature guide</a>
+          <a href="tools.html#tool-pricing">Cake pricing guide</a>
+          <a href="tools.html#tool-bakers">Baker's percentages</a>
+          <a href="tools.html#tool-pan">Pan size converter</a>
+        </div>
+      </div>
+
+      <a href="index.html#about">About</a>
+      <a href="recipes-fr.html">Français</a>
+    </nav>
+  </header>
+
+  <main class="recipes-hub">
+    <section class="recipes-hub-header">
+      <h1>All Recipes</h1>
+      <p>Search by name, ingredient, or tag — or filter by popular bakes and latest recipes!</p>
+      <p>Note: I didn't create these recipes, but I've tested them all and the process is on my Instagram, TikTok, and YouTube! (@Juju_Blinx_Bakery) 🧁💗</p>
+
+      <div class="search-controls">
+        <input
+          type="search"
+          id="recipe-search-input"
+          class="search-input"
+          placeholder="Search recipes (e.g. red velvet, chocolate, brownie)..."
+          aria-label="Search recipes"
+        >
+        <div class="filter-chips" role="group" aria-label="Filter recipes">
+          <button type="button" class="filter-chip active" data-filter="all" data-target="all-recipes-section">All</button>
+          <button type="button" class="filter-chip" data-filter="favorite" data-target="popular-recipes">Popular</button>
+          <button type="button" class="filter-chip" data-filter="latest" data-target="latest-recipes-section">Latest</button>
+          <button type="button" class="filter-chip" data-filter="recent" data-target="recently-viewed">Recently viewed</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="search-results-section" class="recipes" style="display: none;">
+      <h2 id="search-results-heading"></h2>
+      <div id="search-results-grid" class="recipe-grid"></div>
+    </section>
+
+    <section id="popular-recipes" class="recipes">
+      <h2>Popular recipes</h2>
+      <p>Top 6 most-used recipes based on views and scaling (up to 6).</p>
+      <div id="popular-recipes-grid" class="recipe-grid"></div>
+    </section>
+
+    <section id="latest-recipes-section" class="recipes">
+      <h2>Latest recipes</h2>
+      <p>Newest bakes added to the hub.</p>
+      <div id="latest-recipes-grid" class="recipe-grid"></div>
+    </section>
+
+    <section id="all-recipes-section" class="recipes">
+      <h2>Browse all recipes</h2>
+      <p id="no-recipes-found" class="field-hint" style="display: none; text-align: center;">
+        No recipes match your search yet — try another keyword!
+      </p>
+      <div id="all-recipes-grid" class="recipe-grid"></div>
+    </section>
+
+    <section id="recently-viewed" class="recipes">
+      <h2>Recently viewed recipes</h2>
+      <p>Jump back into the last recipes you looked at!</p>
+      <p id="no-recent-msg">You haven't opened any recipes yet — click one above to get started!</p>
+      <div id="recent-recipes-grid" class="recipe-grid"></div>
+    </section>
+  </main>
+
+  <script src="recipes.js"></script>
+</body>
+</html>

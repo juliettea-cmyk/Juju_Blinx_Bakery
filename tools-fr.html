@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Outils de pâtisserie - Juju_Blinx_Bakery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <header class="navbar">
+    <a href="index-fr.html" class="logo">
+      <div class="nav-pfp-wrap">
+        <img src="img/pfp.png" alt="Photo de profil Juju Blinx Bakery" class="nav-pfp">
+      </div>
+      <span>Juju_Blinx_Bakery</span>
+    </a>
+    <nav>
+      <a href="index-fr.html">Accueil</a>
+      <a href="recipes-fr.html">Recettes</a>
+
+      <div class="nav-dropdown">
+        <button type="button" id="tools-menu-btn" class="nav-dropdown-btn" aria-expanded="false" aria-controls="tools-dropdown-menu">
+          Outils de pâtisserie ▾
+        </button>
+        <div id="tools-dropdown-menu" class="nav-dropdown-menu">
+          <a href="tools-fr.html#tool-converter">Convertisseur de mesures</a>
+          <a href="tools-fr.html#tool-resizer">Ajuster une recette</a>
+          <a href="tools-fr.html#tool-oven">Guide des températures</a>
+          <a href="tools-fr.html#tool-pricing">Guide des prix de gâteaux</a>
+          <a href="tools-fr.html#tool-bakers">Pourcentages du boulanger</a>
+          <a href="tools-fr.html#tool-pan">Convertisseur de moules</a>
+        </div>
+      </div>
+
+      <a href="index-fr.html#about">À propos</a>
+      <a href="tools.html">English</a>
+    </nav>
+  </header>
+
+  <main class="tools-page">
+    <div class="tools-stack">
+
+      <!-- 1. Measurement converter -->
+      <section id="tool-converter" class="tool-panel" aria-labelledby="converter-heading">
+        <h2 id="converter-heading" class="tool-title">Convertisseur de mesures</h2>
+
+        <div class="tool-field">
+          <label for="ingredient-select">Ingrédient</label>
+          <select id="ingredient-select">
+            <option value="butter" selected>Beurre</option>
+            <option value="flour">Farine tout usage</option>
+            <option value="sugar">Sucre en poudre</option>
+            <option value="brown-sugar">Cassonade (tassée)</option>
+            <option value="milk">Lait / liquide</option>
+          </select>
+        </div>
+
+        <div class="tool-field">
+          <label for="conv-amount">Quantité</label>
+          <input type="number" id="conv-amount" value="1" min="0" step="any">
+        </div>
+
+        <div class="tool-field">
+          <label for="from-unit">De</label>
+          <select id="from-unit">
+            <option value="cup" selected>Tasses US (cups)</option>
+            <option value="tbsp">Cuillères à soupe (tbsp)</option>
+            <option value="tsp">Cuillères à café (tsp)</option>
+            <option value="oz">Onces (oz)</option>
+            <option value="g">Grammes</option>
+          </select>
+        </div>
+
+        <div class="tool-field">
+          <label for="to-unit">Vers</label>
+          <select id="to-unit">
+            <option value="g" selected>Grammes</option>
+            <option value="cup">Tasses US (cups)</option>
+            <option value="tbsp">Cuillères à soupe (tbsp)</option>
+            <option value="tsp">Cuillères à café (tsp)</option>
+            <option value="oz">Onces (oz)</option>
+          </select>
+        </div>
+
+        <p id="conv-result" class="tool-result">environ 227 g</p>
+      </section>
+
+      <!-- 2. Recipe scaler / resizer -->
+      <section id="tool-resizer" class="tool-panel" aria-labelledby="scaler-heading">
+        <h2 id="scaler-heading" class="tool-title">Ajuster une recette</h2>
+
+        <div class="tool-field">
+          <label for="recipe-select">Recette</label>
+          <select id="recipe-select">
+            <option value="cupcakes" selected>Cupcakes au café</option>
+            <option value="cookies">Cookies aux pépites de chocolat</option>
+            <option value="cake">Gâteau à la vanille</option>
+          </select>
+        </div>
+
+        <div class="tool-field">
+          <label for="orig-servings">Portions d'origine</label>
+          <input type="text" id="orig-servings" readonly>
+        </div>
+
+        <div class="tool-field">
+          <label for="pan-size">Taille du moule</label>
+          <input type="text" id="pan-size" readonly>
+        </div>
+
+        <div class="tool-field">
+          <label for="target-servings">Nombre de personnes</label>
+          <input type="number" id="target-servings" value="12" min="1" step="1">
+        </div>
+
+        <div class="tool-result-box">
+          <p id="scale-factor-display" class="tool-result" aria-label="Facteur de multiplication de la recette">× 1</p>
+          <ul id="scaled-ingredients" class="ingredient-list"></ul>
+        </div>
+      </section>
+
+      <!-- 3. Oven temperature guide -->
+      <section id="tool-oven" class="tool-panel" aria-labelledby="oven-heading">
+        <h2 id="oven-heading" class="tool-title">Guide des températures</h2>
+
+        <div class="tool-field">
+          <label for="oven-temp">Température</label>
+          <input type="number" id="oven-temp" value="180" step="any">
+        </div>
+
+        <div class="tool-field">
+          <label for="oven-from">De</label>
+          <select id="oven-from">
+            <option value="c" selected>Celsius (°C)</option>
+            <option value="f">Fahrenheit (°F)</option>
+          </select>
+        </div>
+
+        <div class="tool-field">
+          <label for="oven-to">Vers</label>
+          <select id="oven-to">
+            <option value="f" selected>Fahrenheit (°F)</option>
+            <option value="c">Celsius (°C)</option>
+          </select>
+        </div>
+
+        <p id="oven-result" class="tool-result">environ 356 °F</p>
+      </section>
+
+      <!-- 4. Cake pricing guide -->
+      <section id="tool-pricing" class="tool-panel" aria-labelledby="pricing-heading">
+        <h2 id="pricing-heading" class="tool-title">Guide des prix de gâteaux</h2>
+
+        <div class="tool-field">
+          <label for="cake-ingredients-cost">Coût des ingrédients et boîtes</label>
+          <input type="number" id="cake-ingredients-cost" value="15" min="0" step="any">
+        </div>
+
+        <div class="tool-field">
+          <label for="cake-hours">Heures de préparation et décoration</label>
+          <input type="number" id="cake-hours" value="3" min="0" step="any">
+        </div>
+
+        <div class="tool-field">
+          <label for="cake-hourly-rate">Valeur de votre temps par heure</label>
+          <input type="number" id="cake-hourly-rate" value="15" min="0" step="any">
+        </div>
+
+        <div class="tool-field">
+          <label for="cake-markup">Coûts cachés et marge (%)</label>
+          <p class="field-hint">% supplémentaire appliqué au total (ingrédients + main d'œuvre) pour couvrir supports, boîtes, énergie du four et imprévus.</p>
+          <input type="number" id="cake-markup" value="15" min="0" step="any">
+        </div>
+
+        <p id="cake-price-result" class="tool-result">environ 70.15</p>
+      </section>
+
+      <!-- 5. Baker's percentages calculator -->
+      <section id="tool-bakers" class="tool-panel" aria-labelledby="bakers-heading">
+        <h2 id="bakers-heading" class="tool-title">Pourcentages du boulanger</h2>
+        <p class="field-hint">Adaptez vos proportions de pain et pâte selon le poids de la farine.</p>
+
+        <div class="tool-field">
+          <label for="bp-flour">Poids de farine (g)</label>
+          <p class="field-hint">La farine correspond toujours à 100 %. Chaque autre ingrédient est calculé à partir d'elle.</p>
+          <input type="number" id="bp-flour" value="500" min="1" step="any">
+        </div>
+
+        <div class="tool-field">
+          <label for="bp-hydration">Eau / liquide (%)</label>
+          <input type="number" id="bp-hydration" value="65" min="0" step="any">
+        </div>
+
+        <div class="tool-field">
+          <label for="bp-salt">Sel (%)</label>
+          <input type="number" id="bp-salt" value="2" min="0" step="any">
+        </div>
+
+        <div class="tool-field">
+          <label for="bp-yeast">Levure (%)</label>
+          <input type="number" id="bp-yeast" value="1" min="0" step="any">
+        </div>
+
+        <div class="tool-field">
+          <label for="bp-fat">Beurre / sucre / extras (%)</label>
+          <input type="number" id="bp-fat" value="0" min="0" step="any">
+        </div>
+
+        <div class="tool-result-box">
+          <p id="bp-total-weight" class="tool-result">Total : 840 g</p>
+          <ul id="bp-ingredients-list" class="ingredient-list"></ul>
+        </div>
+      </section>
+
+      <!-- 6. Pan size converter -->
+      <section id="tool-pan" class="tool-panel" aria-labelledby="pan-heading">
+        <h2 id="pan-heading" class="tool-title">Convertisseur de moules</h2>
+
+        <div class="tool-field">
+          <label for="pan-recipe-select">Recette</label>
+          <select id="pan-recipe-select">
+            <option value="none">Afficher seulement le facteur</option>
+            <option value="cupcakes">Cupcakes au café</option>
+            <option value="cookies">Cookies aux pépites de chocolat</option>
+            <option value="cake" selected>Gâteau à la vanille</option>
+          </select>
+        </div>
+
+        <div class="tool-field">
+          <label for="pan-from">Moule de la recette</label>
+          <select id="pan-from">
+            <option value="round-6">Rond 15 cm (6 po)</option>
+            <option value="round-8" selected>Rond 20 cm (8 po)</option>
+            <option value="round-9">Rond 23 cm (9 po)</option>
+            <option value="square-8">Carré 20×20 cm (8×8 po)</option>
+            <option value="square-9">Carré 23×23 cm (9×9 po)</option>
+            <option value="rect-9x13">Rectangulaire 23×33 cm (9×13 po)</option>
+          </select>
+        </div>
+
+        <div class="tool-field">
+          <label for="pan-to">Votre moule</label>
+          <select id="pan-to">
+            <option value="round-6">Rond 15 cm (6 po)</option>
+            <option value="round-8">Rond 20 cm (8 po)</option>
+            <option value="round-9" selected>Rond 23 cm (9 po)</option>
+            <option value="square-8">Carré 20×20 cm (8×8 po)</option>
+            <option value="square-9">Carré 23×23 cm (9×9 po)</option>
+            <option value="rect-9x13">Rectangulaire 23×33 cm (9×13 po)</option>
+          </select>
+        </div>
+
+        <div class="tool-result-box">
+          <p id="pan-result" class="tool-result">× 1.27</p>
+          <p id="pan-hint" class="field-hint">Multipliez vos ingrédients par 1.27</p>
+          <ul id="pan-scaled-ingredients" class="ingredient-list"></ul>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <script src="recipes.js"></script>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recette - Juju_Blinx_Bakery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <a href="index-fr.html" class="logo">
+      <div class="nav-pfp-wrap">
+        <img src="img/pfp.png" alt="Photo de profil Juju Blinx Bakery" class="nav-pfp">
+      </div>
+      <span>Juju_Blinx_Bakery</span>
+    </a>
+    <nav>
+      <a href="index-fr.html">Accueil</a>
+      <a href="recipes-fr.html">Recettes</a>
+      
+      <div class="nav-dropdown">
+        <button type="button" id="tools-menu-btn" class="nav-dropdown-btn" aria-expanded="false" aria-controls="tools-dropdown-menu">
+          Outils de pâtisserie ▾
+        </button>
+        <div id="tools-dropdown-menu" class="nav-dropdown-menu">
+          <a href="tools-fr.html#tool-converter">Convertisseur de mesures</a>
+          <a href="tools-fr.html#tool-resizer">Ajuster une recette</a>
+          <a href="tools-fr.html#tool-oven">Guide des températures</a>
+          <a href="tools-fr.html#tool-pricing">Guide des prix de gâteaux</a>
+          <a href="tools-fr.html#tool-bakers">Pourcentages du boulanger</a>
+          <a href="tools-fr.html#tool-pan">Convertisseur de moules</a>
+        </div>
+      </div>
+
+      <a href="index-fr.html#about">À propos</a>
+      <a href="recipes.html">English</a>
+    </nav>
+  </header>
+
+  <main class="recipes">
+    <div id="dynamic-recipe-card"></div>
+  </main>
+
+  <script src="recipes.js"></script>
+</body>
+</html>

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Juju_Blinx_Bakery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <header class="navbar">
+    <a href="index-fr.html" class="logo">
+      <div class="nav-pfp-wrap">
+        <img src="img/pfp.png" alt="Photo de profil Juju Blinx Bakery" class="nav-pfp">
+      </div>
+      <span>Juju_Blinx_Bakery</span>
+    </a>
+    <nav>
+      <a href="index-fr.html">Accueil</a>
+      <a href="recipes-fr.html">Recettes</a>
+
+      <div class="nav-dropdown">
+        <button type="button" id="tools-menu-btn" class="nav-dropdown-btn" aria-expanded="false" aria-controls="tools-dropdown-menu">
+          Outils de pâtisserie ▾
+        </button>
+        <div id="tools-dropdown-menu" class="nav-dropdown-menu">
+          <a href="tools-fr.html#tool-converter">Convertisseur de mesures</a>
+          <a href="tools-fr.html#tool-resizer">Ajuster une recette</a>
+          <a href="tools-fr.html#tool-oven">Guide des températures</a>
+          <a href="tools-fr.html#tool-pricing">Guide des prix de gâteaux</a>
+          <a href="tools-fr.html#tool-bakers">Pourcentages du boulanger</a>
+          <a href="tools-fr.html#tool-pan">Convertisseur de moules</a>
+        </div>
+      </div>
+
+      <a href="#about">À propos</a>
+      <a href="index.html">English</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Des petits plaisirs sucrés - faits maison</h1>
+      <p>Bienvenue dans mon journal de pâtisserie ! Ici, tu trouveras : des recettes, des outils pratiques et plein d'astuces ! ✨</p>
+      <a href="recipes-fr.html" class="btn">Parcourir les recettes</a>
+
+      <!-- Baking tools moved right inside hero-text -->
+      <div id="tools" class="tools-inline">
+        <h2>Outils de pâtisserie 🛠️✨</h2>
+        <p>Convertis tes mesures, adapte exactement les quantités que tu prépares, et plus encore !</p>
+        <a href="tools-fr.html" class="btn">Ouvrir les outils</a>
+      </div>
+    </div>
+
+    <div class="hero-image">
+      <img src="img/IMG_0925.jpg" alt="Cupcakes au café avec glaçage tourbillonné" class="hero-arch">
+    </div>
+  </section>
+
+  <!-- My Latest Recipes Section -->
+  <section id="recipes" class="recipes">
+    <h2>Mes dernières recettes</h2>
+    <p>Note : Je n'ai pas créé ces recettes, mais je les ai toutes testées et le processus est sur mon Instagram, TikTok et YouTube ! (@Juju_Blinx_Bakery) 🧁💗</p>
+    <div id="latest-recipes" class="recipe-grid"></div>
+  </section>
+
+  <!-- My Top 3 / Fav Recipes Section -->
+  <section id="favorites" class="recipes">
+    <h2>Mes recettes préférées</h2>
+    <p>Mon top 3 personnel que je refais tout le temps ! 💗✨</p>
+    <div id="fav-recipes-grid" class="recipe-grid"></div>
+  </section>
+
+  <!-- Recently Viewed Recipes -->
+  <section id="recently-viewed" class="recipes">
+    <h2>Recettes vues récemment</h2>
+    <p>Retourne vite voir les dernières recettes que tu as regardées !</p>
+    <p id="no-recent-msg">Tu n'as encore ouvert aucune recette — clique sur une ci-dessus pour commencer !</p>
+    <div id="recent-recipes-grid" class="recipe-grid"></div>
+  </section>
+
+  <!-- About Me Section -->
+  <section id="about" class="about">
+    <div class="about-container">
+      <div class="about-pfp-wrap">
+        <img src="img/pfp.png" alt="À propos de moi" class="about-pfp">
+      </div>
+      <div class="about-text">
+        <h2>À propos de moi</h2>
+        <p>Pâtissière autodidacte pleine d'ambitions ! 👩🏻‍🍳💗✨<br>Je peux passer des heures en cuisine à procrastiner mes devoirs autant que possible. Je craque si ça ne sort pas comme je veux.<br>Mais je choisirais la pâtisserie à la place de n'importe quel autre hobby !</p>
+      </div>
+    </div>
+  </section>
+
+  <script src="recipes.js"></script>
+</body>
+</html>

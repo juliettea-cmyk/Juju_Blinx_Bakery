@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recipe - Juju_Blinx_Bakery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <a href="index.html" class="logo">
+      <div class="nav-pfp-wrap">
+        <img src="img/pfp.png" alt="Juju Blinx Bakery profile picture" class="nav-pfp">
+      </div>
+      <span>Juju_Blinx_Bakery</span>
+    </a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="recipes.html">Recipes</a>
+
+      <div class="nav-dropdown">
+        <button type="button" id="tools-menu-btn" class="nav-dropdown-btn" aria-expanded="false" aria-controls="tools-dropdown-menu">
+          Baking tools ▾
+        </button>
+        <div id="tools-dropdown-menu" class="nav-dropdown-menu">
+          <a href="tools.html#tool-converter">Measurement converter</a>
+          <a href="tools.html#tool-resizer">Resize a recipe</a>
+          <a href="tools.html#tool-oven">Oven temperature guide</a>
+          <a href="tools.html#tool-pricing">Cake pricing guide</a>
+          <a href="tools.html#tool-bakers">Baker's percentages</a>
+          <a href="tools.html#tool-pan">Pan size converter</a>
+        </div>
+      </div>
+
+      <a href="index.html#about">About</a>
+      <a href="recipes-fr.html">Français</a>
+    </nav>
+  </header>
+
+  <main class="recipes">
+    <div id="dynamic-recipe-card"></div>
+  </main>
+
+  <script src="recipes.js"></script>
+</body>
+</html>

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Juju_Blinx_Bakery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <header class="navbar">
+    <a href="index.html" class="logo">
+      <div class="nav-pfp-wrap">
+        <img src="img/pfp.png" alt="Juju Blinx Bakery profile picture" class="nav-pfp">
+      </div>
+      <span>Juju_Blinx_Bakery</span>
+    </a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="recipes.html">Recipes</a>
+
+      <div class="nav-dropdown">
+        <button type="button" id="tools-menu-btn" class="nav-dropdown-btn" aria-expanded="false" aria-controls="tools-dropdown-menu">
+          Baking tools ▾
+        </button>
+        <div id="tools-dropdown-menu" class="nav-dropdown-menu">
+          <a href="tools.html#tool-converter">Measurement converter</a>
+          <a href="tools.html#tool-resizer">Resize a recipe</a>
+          <a href="tools.html#tool-oven">Oven temperature guide</a>
+          <a href="tools.html#tool-pricing">Cake pricing guide</a>
+          <a href="tools.html#tool-bakers">Baker's percentages</a>
+          <a href="tools.html#tool-pan">Pan size converter</a>
+        </div>
+      </div>
+
+      <a href="#about">About</a>
+      <a href="index-fr.html">Français</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Sweet things, made at home</h1>
+      <p>Welcome to my baking diary! Here, you will find: recipes, handy tools and a bunch of baking tips!✨</p>
+      <a href="recipes.html" class="btn">Browse recipes</a>
+
+      <!-- Baking tools moved right inside hero-text -->
+      <div id="tools" class="tools-inline">
+        <h2>Baking tools 🛠️✨</h2>
+        <p>Convert measurements, know exactly the amount you're baking, and more!</p>
+        <a href="tools.html" class="btn">Open the tools</a>
+      </div>
+    </div>
+
+    <div class="hero-image">
+      <img src="img/IMG_0925.jpg" alt="Coffee cupcakes with swirled frosting" class="hero-arch">
+    </div>
+  </section>
+
+  <!-- My Latest Recipes Section -->
+  <section id="recipes" class="recipes">
+    <h2>My latest recipes</h2>
+    <p>Note: I haven't created these recipes, but I've tested them all and the process is on my Instagram, TikTok, and YouTube! (@Juju_Blinx_Bakery) 🧁💗</p>
+    <div id="latest-recipes" class="recipe-grid"></div>
+  </section>
+
+  <!-- My Top 3 / Fav Recipes Section -->
+  <section id="favorites" class="recipes">
+    <h2>My favorite recipes</h2>
+    <p>My personal top 3 bakes that I keep coming back to! 💗✨</p>
+    <div id="fav-recipes-grid" class="recipe-grid"></div>
+  </section>
+
+  <!-- Recently Viewed recipes -->
+  <section id="recently-viewed" class="recipes">
+    <h2>Recently viewed recipes</h2>
+    <p>Jump back into the last recipes you looked at!</p>
+    <p id="no-recent-msg">You haven't opened any recipes yet — click one above to get started!</p>
+    <div id="recent-recipes-grid" class="recipe-grid"></div>
+  </section>
+
+  <!-- About Me Section -->
+  <section id="about" class="about">
+    <div class="about-container">
+      <div class="about-pfp-wrap">
+        <img src="img/pfp.png" alt="About me" class="about-pfp">
+      </div>
+      <div class="about-text">
+        <h2>About me</h2>
+        <p>Self taught home baker with a lot of ambitions! 👩🏻‍🍳💗✨<br>I could spend hours in the kitchen procrastinating assignments as long as I can. I crash out if it doesn't turn out the way I want.<br>But I would choose baking over any other hobby!</p>
+      </div>
+    </div>
+  </section>
+
+  <script src="recipes.js"></script>
+</body>
+</html>
