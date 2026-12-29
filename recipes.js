@@ -837,7 +837,7 @@ const recipeCatalog = [
       : "recipe.html?id=mini-fig-tarts",
     categories: [],
     baseUses: 0,
-    photo: "img/IMG_1840.jpg",
+    photo: "img/IMG_1840.JPG",
     photoPosition: "50% 50%",
     photoScale: 1,
     tags: [
